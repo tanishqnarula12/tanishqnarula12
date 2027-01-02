@@ -17,14 +17,14 @@
 
 I build polished software that connects **AI, voice interfaces, and full-stack product engineering**. I’m especially interested in making capable tools feel natural to use, while keeping important actions clear and under the user’s control.
 
-> **Currently building:** [XENIO](https://github.com/tanishqnarula12/Xenio) — a voice-first control layer for Hermes Agent, with a desktop interface and explicit approval for sensitive actions.
+> **Currently building:** [XENIO](https://xenio.site) ([code](https://github.com/tanishqnarula12/Xenio)) — a voice-first control layer for Hermes Agent, with a desktop interface and explicit approval for sensitive actions.
 
 ## Featured work
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <strong><a href="https://github.com/tanishqnarula12/Xenio">◈ XENIO</a></strong><br>
+      <strong><a href="https://github.com/tanishqnarula12/Xenio">◈ XENIO</a></strong> · <a href="https://xenio.site">xenio.site</a><br>
       Voice-first AI control for Hermes Agent: hands-free interaction, desktop tools, and approval-based safety.
     </td>
     <td width="50%" valign="top">
